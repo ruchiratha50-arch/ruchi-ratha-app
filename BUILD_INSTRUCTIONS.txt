@@ -1,0 +1,35 @@
+RUCHI RATHA ANDROID APK BUILD GUIDE
+
+This is a Capacitor Android wrapper starter, not a compiled APK.
+
+YOU NEED:
+- Laptop/PC (Windows/macOS/Linux)
+- Node.js LTS
+- Android Studio (stable)
+- Android SDK installed by Android Studio
+- Internet connection
+
+1. Extract this ZIP on your laptop.
+2. Install Node.js LTS from https://nodejs.org/
+3. Install Android Studio from https://developer.android.com/studio
+4. Open a terminal/Command Prompt in the extracted project folder.
+5. Run:
+   npm install
+   npx cap add android
+   npx cap sync android
+   npx cap open android
+6. Android Studio opens. Let Gradle sync and install any SDK components it requests.
+7. For a test APK: Build > Build Bundle(s) / APK(s) > Build APK(s).
+8. When build succeeds, click "locate" in Android Studio. APK is normally under:
+   android/app/build/outputs/apk/debug/app-debug.apk
+9. Transfer app-debug.apk to your Android phone and install it. Allow installation from that source if Android asks.
+
+IMPORTANT PRODUCT LIMITATIONS BEFORE REAL USE:
+- The included web app is a prototype. It stores data locally in the browser/app and is not yet connected to shared Firestore records.
+- Firebase Auth sign-in and real-time shared Firestore sync are not implemented in this wrapper.
+- Do NOT enter real employee, salary, or financial records until we implement and test Firestore sync and restrictive security rules for only Vishnu and Manju.
+- Salary advance and payment are separate ledger entries. Attendance/leave does not automatically deduct salary.
+- Debug APK is for testing. For distribution, create a signed release APK/AAB in Android Studio.
+- Never share Firebase passwords, private service-account JSON, or signing keystore passwords in chat.
+
+If `npx cap add android` reports that Android already exists, do not run it again; continue with `npx cap sync android`.
