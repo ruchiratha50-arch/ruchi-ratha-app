@@ -1,0 +1,8 @@
+{
+  "name": "Ruchi Ratha Business Manager",
+  "short_name": "Ruchi Ratha",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f7f1",
+  "theme_color": "#075b2b"
+}
