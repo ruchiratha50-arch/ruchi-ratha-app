@@ -1,0 +1,12 @@
+Ruchi Ratha Business Manager - updated prototype
+
+Changes:
+- Edit and delete expense entries.
+- Edit and delete Vishnu / Manju ledger entries; balances recalculate from opening balance.
+- Ration & Stock screen: add any item (rice, oil, water plates, etc.) with quantity and unit.
+- Record stock usage; current available quantity is recalculated.
+- Edit or delete stock transactions; stock recalculates from history.
+
+Opening balances in demo: Vishnu Rs 20,000; Manju Rs 50,000.
+
+The current app stores data locally on this device/browser. Firebase shared sync and production readiness are not implemented. Back up data before replacing/reinstalling the app. The GitHub workflow can build this prototype APK after replacing repository root files with these files.
